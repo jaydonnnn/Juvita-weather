@@ -1,0 +1,140 @@
+.app {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+}
+
+.hero__emoji {
+  font-size: 2rem;
+}
+
+.hero__subtitle {
+  margin: 0.5rem 0 0;
+  opacity: 0.85;
+}
+
+.search {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search__input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  color: #0f172a;
+}
+
+.search__input:focus {
+  outline: 2px solid #f8fafc;
+}
+
+.search__button {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #0f172a;
+  color: #f8fafc;
+  transition: transform 0.1s ease, opacity 0.1s ease;
+}
+
+.search__button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.search__button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.message {
+  margin: 0;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+}
+
+.message--error {
+  background: rgba(220, 38, 38, 0.2);
+  border: 1px solid rgba(248, 113, 113, 0.5);
+}
+
+.results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.results__item {
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  color: #f8fafc;
+  transition: background 0.1s ease;
+}
+
+.results__item:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.weather-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: 1.25rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.weather-card__location {
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.weather-card__emoji {
+  font-size: 4rem;
+  line-height: 1.2;
+}
+
+.weather-card__temp {
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.weather-card__desc {
+  font-size: 1.25rem;
+  margin-top: 0.25rem;
+}
+
+.weather-card__meta {
+  margin-top: 0.75rem;
+  opacity: 0.8;
+}
