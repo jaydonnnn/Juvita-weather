@@ -1,0 +1,16 @@
+# Deploy this directory as a private repository's root. Free tier only.
+services:
+  - type: web
+    name: juvita-weather-rain
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: KNMI_API_KEY
+        sync: false
+      - key: RAIN_DATA_DIR
+        value: /data

@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx[http2]>=0.28,<1
+h5py>=3.12,<4
+numpy>=2,<3
+pyproj>=3.6,<4
+pytest>=8,<10
